@@ -59,3 +59,9 @@ function dividir() {
     let resultado = valores.n1 / valores.n2;
     exibirResultado(resultado);
 }
+
+function limpar() {
+    document.getElementById("n1").value = "";
+    document.getElementById("n2").value = "";
+    document.getElementById("resultado").textContent = "0";
+}
